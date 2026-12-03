@@ -28,7 +28,7 @@ February 2024 – January 2026
 
 - Led four engineers on an applicant-tracking platform using TypeScript, NestJS, React, role-based access control, and HackerRank integration.
 - Improved archive document import and export performance through PostgreSQL indexing and Ehcache caching, cutting large imports from 3–4 minutes to under 1 minute.
-- Worked with monitoring, log analysis, and delivery workflows using ELK, Docker, GitHub Actions, and AWS EC2.
+- Worked with monitoring and log analysis using ELK.
 - Supported feature development, bug fixing, production support, and Agile delivery.
 
 ### Associate Software Engineer — Cefalo Bangladesh Ltd.
