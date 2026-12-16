@@ -20,7 +20,7 @@ February 2026 – Present
 - Contributed to platform engineering for DN Media Group across Kong, Varnish, Fastly, Terraform, Kubernetes (EKS), ArgoCD, Kustomize, and shared GitHub Actions workflows.
 - Set up Fastly DDoS protection and Bot Manager, co-developed a Fastly Object Storage proof of concept, and migrated static-asset delivery to it from AWS S3.
 - Built an Uptime.com monitoring dashboard (NestJS, Vue) with live outage detail.
-- Built an AI code-review agent on Amazon Bedrock AgentCore (Claude Agent SDK) that runs parallel reviewers on GitHub pull requests and verifies each finding before posting.
+- Built an AI code-review agent on Amazon Bedrock AgentCore (Claude Agent SDK) that runs parallel reviewers on GitHub pull requests, checks them against the OWASP Top 10, verifies each finding before posting and blocks the merge when a rule is broken.
 - Personal agentic AI tooling: a Claude Code harness with custom subagents, skills and MCP integrations; eight PreToolUse safety hooks that put risky infrastructure, git and secret actions behind human confirmation and reject wrong-identity commits; a multi-agent document pipeline with two independent AI reviewers.
 
 ### Software Engineer I — Cefalo Bangladesh Ltd.
